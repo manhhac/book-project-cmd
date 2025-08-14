@@ -1,0 +1,22 @@
+[
+  {
+    "isbn": "978-0321765723",
+    "title": "The C++ Programming Language",
+    "author": "Bjarne Stroustrup"
+  },
+  {
+    "isbn": "978-0132350884",
+    "title": "Clean Code",
+    "author": "Robert C. Martin"
+  },
+  {
+    "isbn": "978-0201633610",
+    "title": "Design Patterns",
+    "author": "Erich Gamma"
+  },
+  {
+    "isbn": "978-0134494166",
+    "title": "The Go Programming Language",
+    "author": "Alan A. A. Donovan"
+  }
+]
